@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-black h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+<body class="h-full">
+    <div class="max-w-[1400px] w-full mr-auto ml-auto pr-[10px] pl-[10px] h-full mt-5">
+        <div id="loading" class="flex justify-center align-middle h-full">
+            <span class="loading loading-spinner w-[70px] text-white"></span>
+        </div>
+        <div id="error" class="hidden flex flex-col justify-center place-items-center align-middle h-[600px]">
+        <svg class="size-40 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#ffffff" d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z"/></svg>
+        <p class="text-white font-semibold text-2xl">Nimadur xato ketdi!😢</p>
+    </div>
+        <!-- SKELETON  -->
+        <div id="skeleton" class="hidden grid grid-cols-3 grid-rows-3 gap-5 gap-5">
+            <div class="flex w-96 flex-col gap-4">
+                <div class="skeleton h-32 w-full"></div>
+                <div class="skeleton h-4 w-28"></div>
+                <div class="skeleton h-4 w-full"></div>
+                <div class="skeleton h-4 w-full"></div>
+              </div>
+              <div class="flex w-96 flex-col gap-4">
+                <div class="skeleton h-32 w-full"></div>
+                <div class="skeleton h-4 w-28"></div>
+                <div class="skeleton h-4 w-full"></div>
+                <div class="skeleton h-4 w-full"></div>
+              </div>
+              <div class="flex w-96 flex-col gap-4">
+                <div class="skeleton h-32 w-full"></div>
+                <div class="skeleton h-4 w-28"></div>
+                <div class="skeleton h-4 w-full"></div>
+                <div class="skeleton h-4 w-full"></div>
+              </div>
+              <div class="flex w-96 flex-col gap-4">
+                <div class="skeleton h-32 w-full"></div>
+                <div class="skeleton h-4 w-28"></div>
+                <div class="skeleton h-4 w-full"></div>
+                <div class="skeleton h-4 w-full"></div>
+              </div>
+              <div class="flex w-96 flex-col gap-4">
+                <div class="skeleton h-32 w-full"></div>
+                <div class="skeleton h-4 w-28"></div>
+                <div class="skeleton h-4 w-full"></div>
+                <div class="skeleton h-4 w-full"></div>
+              </div>
+              <div class="flex w-96 flex-col gap-4">
+                <div class="skeleton h-32 w-full"></div>
+                <div class="skeleton h-4 w-28"></div>
+                <div class="skeleton h-4 w-full"></div>
+                <div class="skeleton h-4 w-full"></div>
+              </div>
+              <div class="flex w-96 flex-col gap-4">
+                <div class="skeleton h-32 w-full"></div>
+                <div class="skeleton h-4 w-28"></div>
+                <div class="skeleton h-4 w-full"></div>
+                <div class="skeleton h-4 w-full"></div>
+              </div>
+              <div class="flex w-96 flex-col gap-4">
+                <div class="skeleton h-32 w-full"></div>
+                <div class="skeleton h-4 w-28"></div>
+                <div class="skeleton h-4 w-full"></div>
+                <div class="skeleton h-4 w-full"></div>
+              </div>
+              <div class="flex w-96 flex-col gap-4">
+                <div class="skeleton h-32 w-full"></div>
+                <div class="skeleton h-4 w-28"></div>
+                <div class="skeleton h-4 w-full"></div>
+                <div class="skeleton h-4 w-full"></div>
+              </div>
+        </div>
+        <div id="container" class="grid grid-cols-3 grid-rows-3 gap-5"></div>
+       </div>
+    
+       <template id="cardTemplate">
+        <div>
+            <div class="card card-dash bg-base-100 w-96">
+                <div class="card-body">
+                  <h2 class="card-title"></h2>
+                  <p></p>
+                  <div class="card-actions justify-end">
+                    <button class="btn btn-primary delete-btn">🗑</button>
+                    <button class="btn btn-primary info-btn">Batafsil</button>
+                  </div>
+                </div>
+              </div>
+        </div>
+       </template>
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
